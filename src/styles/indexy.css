@@ -305,6 +305,7 @@ button {
 
 /* Right Content Column */
 .content-col {
+  min-width: 0;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -349,6 +350,10 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+}
+
+.action-row.subscribing .action-card {
+  display: none;
 }
 
 .subscribe-box {
@@ -517,9 +522,11 @@ button {
 
 @media (max-width: 809px) {
   .shell {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 20px;
     padding: 60px 16px 88px;
+    max-width: 100%;
+    overflow-x: hidden;
   }
 
   .hero-card {

@@ -290,13 +290,17 @@ const sections = [
       const subscribeEmail = document.getElementById("subscribe-email");
       const subscribeStatus = document.getElementById("subscribe-status");
 
+      const actionRow = document.querySelector(".action-row");
+
       subscribeTrigger?.addEventListener("click", () => {
+        actionRow?.classList.add("subscribing");
         subscribeForm?.classList.add("open");
         subscribeEmail?.focus();
       });
 
       subscribeBack?.addEventListener("click", () => {
         subscribeForm?.classList.remove("open");
+        actionRow?.classList.remove("subscribing");
         if (subscribeStatus) subscribeStatus.textContent = "";
       });
 
