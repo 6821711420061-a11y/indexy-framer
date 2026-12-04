@@ -6,68 +6,68 @@ const sections = [
     id: "projects",
     title: "Projects",
     items: [
-      { label: "Superapp", year: "'22", href: "#projects" },
-      { label: "Offgrid", year: "'23", badge: "new", href: "#projects" },
-      { label: "Community", year: "'23", href: "#projects" },
-      { label: "Coffee to Go", year: "'22", href: "#projects" },
-      { label: "Apex", year: "'23", href: "#projects" },
-      { label: "Design Gifts", year: "'23", href: "#projects" },
-      { label: "Design Vault", year: "'23", href: "#projects" },
-      { label: "Super Resources", year: "'23", href: "#projects" },
-      { label: "Rise", year: "'23", href: "#projects" },
+      { label: "Superapp", meta: "'22", href: "#projects" },
+      { label: "Offgrid", meta: "'23", badge: "new", href: "#projects" },
+      { label: "Community", meta: "'23", href: "#projects" },
+      { label: "Coffee to Go", meta: "'22", href: "#projects" },
+      { label: "Apex", meta: "'23", href: "#projects" },
+      { label: "Design Gifts", meta: "'23", href: "#projects" },
+      { label: "Design Vault", meta: "'23", href: "#projects" },
+      { label: "Super Resources", meta: "'23", href: "#projects" },
+      { label: "Rise", meta: "'23", href: "#projects" },
     ],
   },
   {
     id: "stack",
     title: "Stack",
     items: [
-      { label: "Framer", href: "https://www.framer.com/" },
-      { label: "Typefully", href: "https://typefully.com/" },
-      { label: "Overrides", href: "#stack" },
-      { label: "Circle", href: "https://circle.so/" },
-      { label: "Iconists", href: "#stack" },
-      { label: "Screen Studio", href: "https://screen.studio/" },
-      { label: "Relume", href: "https://www.relume.io/" },
-      { label: "Cleanshot", href: "https://cleanshot.com/" },
-      { label: "Helpscout", href: "https://www.helpscout.com/" },
-      { label: "Figma", href: "https://www.figma.com/" },
+      { label: "Framer", meta: "Web design", href: "https://www.framer.com/" },
+      { label: "Typefully", meta: "Social", href: "https://typefully.com/" },
+      { label: "Overrides", meta: "Code", href: "#stack" },
+      { label: "Circle", meta: "Community", href: "https://circle.so/" },
+      { label: "Iconists", meta: "Icons", href: "#stack" },
+      { label: "Screen Studio", meta: "Video", href: "https://screen.studio/" },
+      { label: "Relume", meta: "Components", href: "https://www.relume.io/" },
+      { label: "Cleanshot", meta: "Screenshots", href: "https://cleanshot.com/" },
+      { label: "Helpscout", meta: "Support", href: "https://www.helpscout.com/" },
+      { label: "Figma", meta: "Design", href: "https://www.figma.com/" },
     ],
   },
   {
     id: "channels",
     title: "Channels",
     items: [
-      { label: "X", href: "https://x.com/franklagendijk" },
-      { label: "LinkedIn", href: "https://www.linkedin.com/" },
-      { label: "Threads", href: "https://www.threads.net/" },
-      { label: "Medium", href: "https://medium.com/" },
-      { label: "Substack", href: "https://substack.com/" },
-      { label: "Spotify", href: "https://open.spotify.com/" },
+      { label: "X", meta: "@franklagendijk", href: "https://x.com/franklagendijk" },
+      { label: "LinkedIn", meta: "Connect", href: "https://www.linkedin.com/" },
+      { label: "Threads", meta: "Follow", href: "https://www.threads.net/" },
+      { label: "Medium", meta: "Articles", href: "https://medium.com/" },
+      { label: "Substack", meta: "Newsletter", href: "https://substack.com/" },
+      { label: "Spotify", meta: "Podcast", href: "https://open.spotify.com/" },
     ],
   },
   {
     id: "features",
     title: "Features",
     items: [
-      { label: "Config", year: "'24", href: "#features" },
-      { label: "Hatch Conference", year: "'23", href: "#features" },
-      { label: "Wall Street Journal", year: "'23", href: "#features" },
-      { label: "New York Times", year: "'22", href: "#features" },
+      { label: "Config", meta: "'24", href: "#features" },
+      { label: "Hatch Conference", meta: "'23", href: "#features" },
+      { label: "Wall Street Journal", meta: "'23", href: "#features" },
+      { label: "New York Times", meta: "'22", href: "#features" },
     ],
   },
   {
     id: "clients",
     title: "Clients",
     items: [
-      { label: "Instagram", href: "https://www.instagram.com/" },
-      { label: "Uber", href: "https://www.uber.com/" },
-      { label: "OpenAI", href: "https://openai.com/" },
+      { label: "Instagram", meta: "Visual design", href: "https://www.instagram.com/" },
+      { label: "Uber", meta: "Product design", href: "https://www.uber.com/" },
+      { label: "OpenAI", meta: "Design system", href: "https://openai.com/" },
     ],
   },
 ];
 ---
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="dark" data-role="Designer">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -146,10 +146,15 @@ const sections = [
         <img
           id="hero-bg-img"
           class="hero-bg"
-          src="/images/vLvsnFKCsSEV8ki1iJ8GfNLJGA-1024.jpg"
-          srcset="/images/vLvsnFKCsSEV8ki1iJ8GfNLJGA-1024.jpg 1024w, /images/vLvsnFKCsSEV8ki1iJ8GfNLJGA-2048.jpg 2048w"
+          src="/images/vE7385XHqzjGSVB0foxVxMIfcA-1024.jpg"
+          srcset="/images/vE7385XHqzjGSVB0foxVxMIfcA-1024.jpg 1024w, /images/vE7385XHqzjGSVB0foxVxMIfcA-2048.jpg 2048w"
           sizes="(max-width: 809px) 100vw, 42vw"
           alt="Anthony portrait background"
+        />
+        <img
+          class="hero-waves"
+          src="/images/xKmdl7iBAQC1mfZjqsbGZEfWL5o.png"
+          alt=""
         />
         <div class="hero-overlay"></div>
 
@@ -239,7 +244,7 @@ const sections = [
                           <span>{item.label}</span>
                           {item.badge && <span class="item-badge">{item.badge}</span>}
                         </span>
-                        {item.year && <span class="item-year">{item.year}</span>}
+                        {item.meta && <span class="item-meta">{item.meta}</span>}
                       </a>
                     </li>
                   );
@@ -265,7 +270,6 @@ const sections = [
     </a>
 
     <script>
-      // Mobile section tabs
       const tabButtons = document.querySelectorAll("[data-tab-target]");
       const sectionBlocks = document.querySelectorAll("[data-section-id]");
 
@@ -283,14 +287,12 @@ const sections = [
         });
       }
 
-      // Subscribe inline form
+      const actionRow = document.querySelector(".action-row");
       const subscribeTrigger = document.getElementById("subscribe-trigger");
       const subscribeForm = document.getElementById("subscribe-form");
       const subscribeBack = document.getElementById("subscribe-back");
       const subscribeEmail = document.getElementById("subscribe-email");
       const subscribeStatus = document.getElementById("subscribe-status");
-
-      const actionRow = document.querySelector(".action-row");
 
       subscribeTrigger?.addEventListener("click", () => {
         actionRow?.classList.add("subscribing");
@@ -315,12 +317,12 @@ const sections = [
         if (subscribeEmail instanceof HTMLInputElement) subscribeEmail.value = "";
       });
 
-      // Dark / Light & Designer / Developer dropdown
       const variantToggle = document.getElementById("variant-toggle");
       const variantMenu = document.getElementById("variant-menu");
       const themeLabel = document.getElementById("variant-theme-label");
       const roleLabel = document.getElementById("variant-role-label");
       const heroSubtitle = document.getElementById("hero-subtitle");
+      const heroBgImg = document.getElementById("hero-bg-img");
 
       variantToggle?.addEventListener("click", (e) => {
         e.stopPropagation();
@@ -349,7 +351,17 @@ const sections = [
       for (const opt of document.querySelectorAll("[data-role-choice]")) {
         opt.addEventListener("click", () => {
           const role = opt.getAttribute("data-role-choice") || "Designer";
+          document.documentElement.setAttribute("data-role", role);
           if (roleLabel) roleLabel.textContent = role;
+          if (heroBgImg instanceof HTMLImageElement) {
+            if (role === "Developer") {
+              heroBgImg.src = "/images/vLvsnFKCsSEV8ki1iJ8GfNLJGA-1024.jpg";
+              heroBgImg.srcset = "/images/vLvsnFKCsSEV8ki1iJ8GfNLJGA-1024.jpg 1024w, /images/vLvsnFKCsSEV8ki1iJ8GfNLJGA-2048.jpg 2048w";
+            } else {
+              heroBgImg.src = "/images/vE7385XHqzjGSVB0foxVxMIfcA-1024.jpg";
+              heroBgImg.srcset = "/images/vE7385XHqzjGSVB0foxVxMIfcA-1024.jpg 1024w, /images/vE7385XHqzjGSVB0foxVxMIfcA-2048.jpg 2048w";
+            }
+          }
           if (heroSubtitle) {
             heroSubtitle.textContent =
               role === "Developer"
