@@ -162,7 +162,8 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`Static server listening on http://${HOST}:${PORT}`);
+  const displayHost = HOST === '0.0.0.0' ? 'localhost' : HOST;
+  console.log(`Static server listening on http://${displayHost}:${PORT} (bound to ${HOST}:${PORT})`);
 });
 
 function shutdown() {
