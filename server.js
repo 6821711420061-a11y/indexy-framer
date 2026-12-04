@@ -1,12 +1,12 @@
-'use strict';
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const http = require('node:http');
-const fs = require('node:fs');
-const path = require('node:path');
-
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT) || 3000;
 const HOST = process.env.HOST || '0.0.0.0';
-const SITE_DIR = path.resolve(__dirname, 'site');
+const DIST_DIR = path.resolve(__dirname, 'dist');
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -35,21 +35,18 @@ const MIME_TYPES = {
 };
 
 /**
- * Safely resolve a URL pathname inside SITE_DIR, returning null if it escapes.
+ * Safely resolve a URL pathname inside DIST_DIR, returning null if it escapes.
  */
 function safeResolve(pathname) {
   const normalized = path.posix.normalize(pathname);
   const relative = normalized.replace(/^\/+/, '');
-  const resolved = path.resolve(SITE_DIR, relative);
-  if (resolved !== SITE_DIR && !resolved.startsWith(SITE_DIR + path.sep)) {
+  const resolved = path.resolve(DIST_DIR, relative);
+  if (resolved !== DIST_DIR && !resolved.startsWith(DIST_DIR + path.sep)) {
     return null;
   }
   return resolved;
 }
 
-/**
- * Return file stats if path exists and is a regular file, otherwise null.
- */
 async function statFile(filePath) {
   if (!filePath) return null;
   try {
@@ -60,14 +57,11 @@ async function statFile(filePath) {
   }
 }
 
-/**
- * Resolve a request pathname to a static file or route index.
- */
 async function resolveRoute(pathname) {
   const candidates = [];
 
   if (pathname === '/') {
-    candidates.push(path.join(SITE_DIR, 'index.html'));
+    candidates.push(path.join(DIST_DIR, 'index.html'));
   } else {
     const exact = safeResolve(pathname);
     if (!exact) return { filePath: null, status: 403 };
@@ -88,10 +82,9 @@ async function resolveRoute(pathname) {
     }
   }
 
-  // Fall back to Framer's exported 404 page if present.
   for (const notFoundPath of [
-    path.join(SITE_DIR, '404', 'index.html'),
-    path.join(SITE_DIR, '404.html'),
+    path.join(DIST_DIR, '404.html'),
+    path.join(DIST_DIR, '404', 'index.html'),
   ]) {
     const stat = await statFile(notFoundPath);
     if (stat) {

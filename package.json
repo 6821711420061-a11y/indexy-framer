@@ -2,10 +2,17 @@
   "name": "indexy-framer",
   "version": "1.0.0",
   "private": true,
-  "description": "Minimal Node static server for the exported Indexy Framer site",
+  "type": "module",
+  "description": "Astro static site and minimal Node static server for Indexy",
   "main": "server.js",
   "scripts": {
+    "dev": "astro dev --port 3000",
+    "build": "astro build",
+    "preview": "astro preview --port 3000",
     "start": "node server.js"
+  },
+  "dependencies": {
+    "astro": "^6.1.3"
   },
   "engines": {
     "node": ">=18"

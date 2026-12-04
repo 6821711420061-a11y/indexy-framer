@@ -1,14 +1,18 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover">
-  <title>Page Not Found | Framer</title>
-  <style>
-    /* Mirrors FramerStudio's empty state styles, see static/static.go. */
+---
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover" />
+    <title>Page Not Found | Indexy</title>
+    <style is:global>
     @font-face {
       font-display: swap;
       font-family: "Inter Variable UI";
       font-style: normal;
       font-weight: 100 900;
-      src: url("https://app.framerstatic.com/InterVariable.latin-5EYCRJRY.woff2")
+      src: url("/fonts/InterVariable.latin-5EYCRJRY.woff2")
         format("woff2");
     }
 
@@ -124,16 +128,9 @@
 
     a:hover {
       background-color: var(--button-background-hover);
-    }
-  </style>
-
-  </head><body>
-    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="21" fill="currentColor" overflow="visible" style="color: var(--text-title)">
-      <path d="M14 0v7H7L0 0ZM0 7h7l7 7H7v7l-7-7Z"></path>
-    </svg>
-    <h1>Page not found</h1>
-    <p>This page doesn’t exist or has moved.</p>
-    <a href="../index.html">Back to home</a>
-  
-
-</body></html>
+    }</style>
+  </head>
+  <body>
+    <Fragment set:html={"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"14\" height=\"21\" fill=\"currentColor\" overflow=\"visible\" style=\"color: var(--text-title)\">\n      <path d=\"M14 0v7H7L0 0ZM0 7h7l7 7H7v7l-7-7Z\"></path>\n    </svg>\n    <h1>Page not found</h1>\n    <p>This page doesn’t exist or has moved.</p>\n    <a href=\"../index.html\">Back to home</a>"} />
+  </body>
+</html>
