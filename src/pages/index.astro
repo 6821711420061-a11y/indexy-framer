@@ -23,12 +23,12 @@ const sections = [
     items: [
       { label: "Framer", meta: "Web design", href: "https://www.framer.com/" },
       { label: "Typefully", meta: "Social", href: "https://typefully.com/" },
-      { label: "Overrides", meta: "Code", href: "#stack" },
+      { label: "Overrides", meta: "Web design", href: "#stack" },
       { label: "Circle", meta: "Community", href: "https://circle.so/" },
-      { label: "Iconists", meta: "Icons", href: "#stack" },
+      { label: "Iconists", meta: "Design", href: "#stack" },
       { label: "Screen Studio", meta: "Video", href: "https://screen.studio/" },
-      { label: "Relume", meta: "Components", href: "https://www.relume.io/" },
-      { label: "Cleanshot", meta: "Screenshots", href: "https://cleanshot.com/" },
+      { label: "Relume", meta: "Web design", href: "https://www.relume.io/" },
+      { label: "Cleanshot", meta: "Social", href: "https://cleanshot.com/" },
       { label: "Helpscout", meta: "Support", href: "https://www.helpscout.com/" },
       { label: "Figma", meta: "Design", href: "https://www.figma.com/" },
     ],
@@ -37,10 +37,10 @@ const sections = [
     id: "channels",
     title: "Channels",
     items: [
-      { label: "X", meta: "@franklagendijk", href: "https://x.com/franklagendijk" },
-      { label: "LinkedIn", meta: "Connect", href: "https://www.linkedin.com/" },
-      { label: "Threads", meta: "Follow", href: "https://www.threads.net/" },
-      { label: "Medium", meta: "Articles", href: "https://medium.com/" },
+      { label: "X", meta: "Social", href: "https://x.com/franklagendijk" },
+      { label: "LinkedIn", meta: "Social", href: "https://www.linkedin.com/" },
+      { label: "Threads", meta: "Social", href: "https://www.threads.net/" },
+      { label: "Medium", meta: "Blog", href: "https://medium.com/" },
       { label: "Substack", meta: "Newsletter", href: "https://substack.com/" },
       { label: "Spotify", meta: "Podcast", href: "https://open.spotify.com/" },
     ],
@@ -60,8 +60,8 @@ const sections = [
     title: "Clients",
     items: [
       { label: "Instagram", meta: "Visual design", href: "https://www.instagram.com/" },
-      { label: "Uber", meta: "Product design", href: "https://www.uber.com/" },
-      { label: "OpenAI", meta: "Design system", href: "https://openai.com/" },
+      { label: "Uber", meta: "Visual design", href: "https://www.uber.com/" },
+      { label: "OpenAI", meta: "Visual design", href: "https://openai.com/" },
     ],
   },
 ];
@@ -97,7 +97,7 @@ const sections = [
   <body>
     <header class="topbar">
       <a class="topbar-brand" href="/">
-        <img src="/images/W49I2VBb3MRRrHHkGGfFSYXhM.svg" alt="" width="14" height="14" />
+        <img src="/images/W49I2VBb3MRRrHHkGGfFSYXhM.svg" alt="" width="18" height="18" />
         <span>Index</span>
       </a>
 
@@ -111,6 +111,9 @@ const sections = [
         >
           <span id="variant-theme-label">Dark</span>
           <span id="variant-role-label" class="muted">Designer</span>
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
         </button>
 
         <div id="variant-menu" class="variant-menu" role="menu" aria-label="Theme and role">
@@ -146,20 +149,18 @@ const sections = [
         <img
           id="hero-bg-img"
           class="hero-bg"
-          src="/images/vE7385XHqzjGSVB0foxVxMIfcA-1024.jpg"
-          srcset="/images/vE7385XHqzjGSVB0foxVxMIfcA-1024.jpg 1024w, /images/vE7385XHqzjGSVB0foxVxMIfcA-2048.jpg 2048w"
-          sizes="(max-width: 809px) 100vw, 42vw"
-          alt="Anthony portrait background"
+          src="/images/xKmdl7iBAQC1mfZjqsbGZEfWL5o.png"
+          alt="Anthony portrait"
         />
         <img
-          class="hero-waves"
-          src="/images/xKmdl7iBAQC1mfZjqsbGZEfWL5o.png"
+          class="hero-grain"
+          src="/images/3mJVtyUP9hV645jfbok0sn2mv5k.png"
           alt=""
         />
         <div class="hero-overlay"></div>
 
         <div class="hero-logo">
-          <img src="/images/W49I2VBb3MRRrHHkGGfFSYXhM.svg" alt="Indexy logo" width="28" height="28" />
+          <img src="/images/W49I2VBb3MRRrHHkGGfFSYXhM.svg" alt="Indexy logo" width="34" height="34" />
         </div>
 
         <div class="hero-copy">
@@ -356,10 +357,8 @@ const sections = [
           if (heroBgImg instanceof HTMLImageElement) {
             if (role === "Developer") {
               heroBgImg.src = "/images/vLvsnFKCsSEV8ki1iJ8GfNLJGA-1024.jpg";
-              heroBgImg.srcset = "/images/vLvsnFKCsSEV8ki1iJ8GfNLJGA-1024.jpg 1024w, /images/vLvsnFKCsSEV8ki1iJ8GfNLJGA-2048.jpg 2048w";
             } else {
-              heroBgImg.src = "/images/vE7385XHqzjGSVB0foxVxMIfcA-1024.jpg";
-              heroBgImg.srcset = "/images/vE7385XHqzjGSVB0foxVxMIfcA-1024.jpg 1024w, /images/vE7385XHqzjGSVB0foxVxMIfcA-2048.jpg 2048w";
+              heroBgImg.src = "/images/xKmdl7iBAQC1mfZjqsbGZEfWL5o.png";
             }
           }
           if (heroSubtitle) {
