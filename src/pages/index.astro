@@ -214,17 +214,23 @@ const sections = [
 
         <a
           class="buy-btn"
-          href="https://pixelpal.lemonsqueezy.com/buy/c0ef2e95-722d-4e64-945b-148958188506"
+          href="https://www.hausofpy.me/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Buy $39
+          Grid
         </a>
       </div>
     </header>
 
     <main class="shell">
       <aside class="hero-card">
+        <img
+          class="hero-bg"
+          src="/images/xKmdl7iBAQC1mfZjqsbGZEfWL5o.png"
+          data-developer-src="/images/vLvsnFKCsSEV8ki1iJ8GfNLJGA-1024.jpg"
+          alt=""
+        />
         <img
           class="hero-grain"
           src="/images/3mJVtyUP9hV645jfbok0sn2mv5k.png"
@@ -349,6 +355,8 @@ const sections = [
       const variantToggle = document.getElementById("variant-toggle");
       const variantMenu = document.getElementById("variant-menu");
       const themeLabel = document.getElementById("variant-theme-label");
+      const heroImage = document.querySelector<HTMLImageElement>(".hero-bg");
+      const designerImage = heroImage?.src;
       const roleLabel = document.getElementById("variant-role-label");
 
       variantToggle?.addEventListener("click", (e) => {
@@ -379,6 +387,9 @@ const sections = [
         opt.addEventListener("click", () => {
           const role = opt.getAttribute("data-role-choice") || "Designer";
           document.documentElement.setAttribute("data-role", role);
+          if (heroImage && designerImage && heroImage.dataset.developerSrc) {
+            heroImage.src = role === "Developer" ? heroImage.dataset.developerSrc : designerImage;
+          }
           if (roleLabel) roleLabel.textContent = role;
           for (const o of document.querySelectorAll("[data-role-choice]")) {
             o.setAttribute("aria-checked", o === opt ? "true" : "false");
