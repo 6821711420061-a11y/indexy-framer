@@ -603,7 +603,9 @@ button {
   }
 
   .action-row {
-    display: none;
+    grid-template-columns: auto auto minmax(0, 1fr);
+    gap: 12px;
+    overflow-wrap: anywhere;
   }
 
   .mobile-tabs {
